@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-28T08:10:41.845Z",
+  "generatedAt": "2026-11-29T07:28:52.854Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 35130,
-    "curated": 576,
+    "curated": 577,
     "automaticallyDiscovered": 34891,
     "patchFilesConfirmed": 31682,
-    "published": 35467,
-    "manifestRejected": 3762,
-    "pendingReview": 3762,
+    "published": 35468,
+    "manifestRejected": 3763,
+    "pendingReview": 3763,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1177902,6 +1177902,37 @@
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/12806611?v=4"
+    },
+    {
+      "id": "miuiadmin/dsh-berrycode",
+      "name": "dsh-berrycode-workspace",
+      "owner": "miuiadmin",
+      "url": "https://github.com/miuiadmin/dsh-berrycode",
+      "description": {
+        "zh": "Native in-process engineering autonomy control-plane microkernel for DeepSeek Harness (DSH)",
+        "en": "Native in-process engineering autonomy control-plane microkernel for DeepSeek Harness (DSH)"
+      },
+      "category": "tools",
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "pushedAt": "2026-11-29T07:20:12Z",
+      "addedAt": "2026-11-29",
+      "source": "curated",
+      "trustLevel": "curated",
+      "verification": {
+        "manifest": "not_validated",
+        "patch": "not_checked",
+        "installation": "not_tested"
+      },
+      "install": "",
+      "archived": false,
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/33443359?v=4"
     }
   ]
 }
