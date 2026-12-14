@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-13T13:44:23.282Z",
+  "generatedAt": "2026-12-14T06:27:09.121Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 38384,
-    "curated": 576,
+    "curated": 577,
     "automaticallyDiscovered": 38360,
-    "patchFilesConfirmed": 34974,
-    "published": 38936,
+    "patchFilesConfirmed": 34975,
+    "published": 38937,
     "manifestRejected": 3936,
     "pendingReview": 3936,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1293777,6 +1293777,40 @@
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/12806611?v=4"
+    },
+    {
+      "id": "A1311981684/dsh-air-glass-theme",
+      "name": "dsh-air-glass-theme",
+      "owner": "A1311981684",
+      "url": "https://github.com/A1311981684/dsh-air-glass-theme",
+      "description": {
+        "zh": "Air Glass — an Apple-inspired air-and-glass theme for the DeepSeek Harness web UI.",
+        "en": "Air Glass — an Apple-inspired air-and-glass theme for the DeepSeek Harness web UI."
+      },
+      "category": "theme",
+      "stars": 0,
+      "forks": 0,
+      "language": "CSS",
+      "pushedAt": "2026-12-14T06:26:41Z",
+      "addedAt": "2026-12-14",
+      "source": "curated",
+      "trustLevel": "curated",
+      "verification": {
+        "manifest": "shape_validated",
+        "patch": "exists",
+        "installation": "not_tested"
+      },
+      "install": "dsh plugin --profile web add github:A1311981684/dsh-air-glass-theme",
+      "archived": false,
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "glass",
+        "theme",
+        "ui"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/31461048?v=4"
     }
   ]
 }
