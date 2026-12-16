@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-15T19:48:03.028Z",
+  "generatedAt": "2026-12-16T02:55:57.298Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 39047,
-    "curated": 576,
+    "curated": 577,
     "automaticallyDiscovered": 39025,
-    "patchFilesConfirmed": 35605,
-    "published": 39601,
+    "patchFilesConfirmed": 35606,
+    "published": 39602,
     "manifestRejected": 3968,
     "pendingReview": 3968,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1316205,6 +1316205,41 @@
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/12806611?v=4"
+    },
+    {
+      "id": "Kirakila7/dsh-persistent-work",
+      "name": "dsh-persistent-work",
+      "owner": "Kirakila7",
+      "url": "https://github.com/Kirakila7/dsh-persistent-work",
+      "description": {
+        "zh": "Harness-level persistent work mode for DeepSeek Harness: same-turn continuation, a 24-hour deadline context, and local clock/sleep tools.",
+        "en": "Harness-level persistent work mode for DeepSeek Harness: same-turn continuation, a 24-hour deadline context, and local clock/sleep tools."
+      },
+      "category": "tools",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-16T02:54:44Z",
+      "addedAt": "2026-12-16",
+      "source": "curated",
+      "trustLevel": "curated",
+      "verification": {
+        "manifest": "shape_validated",
+        "patch": "exists",
+        "installation": "not_tested"
+      },
+      "install": "dsh plugin --profile web add github:Kirakila7/dsh-persistent-work",
+      "archived": false,
+      "topics": [
+        "agent-loop",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "long-running",
+        "persistent-mode",
+        "persistent-work"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/307885314?v=4"
     }
   ]
 }
