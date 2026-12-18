@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T06:14:52.921Z",
+  "generatedAt": "2026-12-18T01:37:39.947Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 39515,
-    "curated": 576,
-    "automaticallyDiscovered": 39544,
+    "curated": 577,
+    "automaticallyDiscovered": 39543,
     "patchFilesConfirmed": 36089,
     "published": 40120,
     "manifestRejected": 4003,
     "pendingReview": 4003,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -147028,23 +147028,23 @@
       "owner": "ShawnRen57",
       "url": "https://github.com/ShawnRen57/dsh-whale-trail",
       "description": {
-        "zh": "Whale Trail · 鲸迹 — automatic local achievement badges for DeepSeek Harness",
-        "en": "Whale Trail · 鲸迹 — automatic local achievement badges for DeepSeek Harness"
+        "zh": "鲸迹 v4.0.0 在本机记录成就，收集 160 种水族生物，布置像素水族馆。鲸鱼娘提示任务进度，还能生成年度航海护照。",
+        "en": "Whale Trail v4.0.0 adds a pixel aquarium, 160 species, local badges, Agent task signals and an annual passport."
       },
       "category": "theme",
       "stars": 4,
       "forks": 0,
       "language": "TypeScript",
-      "pushedAt": "2026-12-15T08:56:49Z",
+      "pushedAt": "2026-12-17T14:05:15Z",
       "addedAt": "2026-10-21",
-      "source": "discovered",
-      "trustLevel": "manifest_verified",
+      "source": "curated",
+      "trustLevel": "curated",
       "verification": {
         "manifest": "shape_validated",
         "patch": "exists",
         "installation": "not_tested"
       },
-      "install": "dsh plugin --profile web add github:ShawnRen57/dsh-whale-trail",
+      "install": "dsh plugin --profile web add github:ShawnRen57/dsh-whale-trail#4a414df7576765d24d7bec8ab6b5b4bbbf93d350 --ignore-scripts",
       "archived": false,
       "topics": [
         "achievements",
