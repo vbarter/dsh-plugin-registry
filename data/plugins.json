@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-18T01:37:39.947Z",
+  "generatedAt": "2026-12-18T02:01:12.000Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -147028,14 +147028,14 @@
       "owner": "ShawnRen57",
       "url": "https://github.com/ShawnRen57/dsh-whale-trail",
       "description": {
-        "zh": "鲸迹 v4.0.0 在本机记录成就，收集 160 种水族生物，布置像素水族馆。鲸鱼娘提示任务进度，还能生成年度航海护照。",
-        "en": "Whale Trail v4.0.0 adds a pixel aquarium, 160 species, local badges, Agent task signals and an annual passport."
+        "zh": "鲸迹 · Whale Trail — 和 Agent 对话，解锁徽章和海洋生物，在新会话页打造自己的像素水族馆。",
+        "en": "Whale Trail — Earn badges and collect sea creatures as you chat. Build a pixel aquarium on your new chat page."
       },
       "category": "theme",
       "stars": 4,
       "forks": 0,
       "language": "TypeScript",
-      "pushedAt": "2026-12-17T14:05:15Z",
+      "pushedAt": "2026-12-18T02:01:12Z",
       "addedAt": "2026-10-21",
       "source": "curated",
       "trustLevel": "curated",
@@ -147044,7 +147044,7 @@
         "patch": "exists",
         "installation": "not_tested"
       },
-      "install": "dsh plugin --profile web add github:ShawnRen57/dsh-whale-trail#4a414df7576765d24d7bec8ab6b5b4bbbf93d350 --ignore-scripts",
+      "install": "dsh plugin --profile web add github:ShawnRen57/dsh-whale-trail#a3a78af2e5255848d92e9dddf923bde9eef83f2e --ignore-scripts",
       "archived": false,
       "topics": [
         "achievements",
@@ -147053,7 +147053,7 @@
         "dsh-plugin",
         "whale-trail"
       ],
-      "icon": "https://avatars.githubusercontent.com/u/287868363?v=4"
+      "icon": "https://raw.githubusercontent.com/ShawnRen57/dsh-whale-trail/v4.0.1/icon.png"
     },
     {
       "id": "baracamera/dsh-theme-brutal-garden",
