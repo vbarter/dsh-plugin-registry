@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-22T07:00:05.182Z",
+  "generatedAt": "2026-12-22T14:59:41.397Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 41014,
-    "curated": 576,
+    "curated": 577,
     "automaticallyDiscovered": 41215,
-    "patchFilesConfirmed": 37661,
-    "published": 41791,
+    "patchFilesConfirmed": 37662,
+    "published": 41792,
     "manifestRejected": 4095,
     "pendingReview": 4095,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1389774,6 +1389774,39 @@
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/12806611?v=4"
+    },
+    {
+      "id": "OnesZhang/dsh-ongoing-sessions",
+      "name": "dsh-ongoing-sessions",
+      "owner": "OnesZhang",
+      "url": "https://github.com/OnesZhang/dsh-ongoing-sessions",
+      "description": {
+        "zh": "Collects sessions that need attention, are running, finished but unread, or were recently active into one collapsible sidebar section.",
+        "en": "Collects sessions that need attention, are running, finished but unread, or were recently active into one collapsible sidebar section."
+      },
+      "category": "session",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-22T14:48:44Z",
+      "addedAt": "2026-12-22",
+      "source": "curated",
+      "trustLevel": "curated",
+      "verification": {
+        "manifest": "shape_validated",
+        "patch": "exists",
+        "installation": "not_tested"
+      },
+      "install": "dsh plugin --profile web add github:OnesZhang/dsh-ongoing-sessions",
+      "archived": false,
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "sessions",
+        "sidebar"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/49380376?v=4"
     }
   ]
 }
