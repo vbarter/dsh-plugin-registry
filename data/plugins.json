@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T07:05:32.072Z",
+  "generatedAt": "2026-12-28T15:47:20.600Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 42744,
-    "curated": 576,
+    "curated": 577,
     "automaticallyDiscovered": 43009,
-    "patchFilesConfirmed": 39346,
-    "published": 43585,
+    "patchFilesConfirmed": 39347,
+    "published": 43586,
     "manifestRejected": 4204,
     "pendingReview": 4204,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1449826,6 +1449826,37 @@
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/12806611?v=4"
+    },
+    {
+      "id": "DIY-WASABI-LAB/dsh-phone-cast",
+      "name": "@local/dsh-phone-cast",
+      "owner": "DIY-WASABI-LAB",
+      "url": "https://github.com/DIY-WASABI-LAB/dsh-phone-cast",
+      "description": {
+        "zh": "Official site: https://jiemoai.work/ (the model loader is also on that page). DSH full-Harness and session-information bridge for DIY-GO and the Windows sync client. Provides the info protocol (hello/list/open/poll/send/create/cancel/archive) plus the webRpc/webFetch/webBundle/stream* HostTunnel channel and preset workspace/session/chat JSON APIs over the model-loader API-forwarding/P2P link; the legacy screen projection protocol remains available for older clients.",
+        "en": "Official site: https://jiemoai.work/ (the model loader is also on that page). DSH full-Harness and session-information bridge for DIY-GO and the Windows sync client. Provides the info protocol (hello/list/open/poll/send/create/cancel/archive) plus the webRpc/webFetch/webBundle/stream* HostTunnel channel and preset workspace/session/chat JSON APIs over the model-loader API-forwarding/P2P link; the legacy screen projection protocol remains available for older clients."
+      },
+      "category": "model",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-28T15:24:27Z",
+      "addedAt": "2026-12-28",
+      "source": "curated",
+      "trustLevel": "curated",
+      "verification": {
+        "manifest": "shape_validated",
+        "patch": "exists",
+        "installation": "not_tested"
+      },
+      "install": "dsh plugin --profile web add github:DIY-WASABI-LAB/dsh-phone-cast",
+      "archived": false,
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/373421923?v=4"
     }
   ]
 }
