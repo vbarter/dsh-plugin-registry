@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-28T07:05:32.072Z",
+  "generatedAt": "2026-12-28T15:47:31.845Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 42744,
-    "curated": 576,
+    "curated": 577,
     "automaticallyDiscovered": 43009,
-    "patchFilesConfirmed": 39346,
-    "published": 43585,
+    "patchFilesConfirmed": 39347,
+    "published": 43586,
     "manifestRejected": 4204,
     "pendingReview": 4204,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1449826,6 +1449826,37 @@
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/12806611?v=4"
+    },
+    {
+      "id": "DIY-WASABI-LAB/dsh-session-hub",
+      "name": "@local/dsh-session-hub",
+      "owner": "DIY-WASABI-LAB",
+      "url": "https://github.com/DIY-WASABI-LAB/dsh-session-hub",
+      "description": {
+        "zh": "Official site: https://jiemoai.work/ (Jiemo Lab) — Session Hub lets sessions join multiple renameable workspaces and message each other across them.",
+        "en": "Official site: https://jiemoai.work/ (Jiemo Lab) — Session Hub lets sessions join multiple renameable workspaces and message each other across them."
+      },
+      "category": "session",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-28T15:24:33Z",
+      "addedAt": "2026-12-28",
+      "source": "curated",
+      "trustLevel": "curated",
+      "verification": {
+        "manifest": "shape_validated",
+        "patch": "exists",
+        "installation": "not_tested"
+      },
+      "install": "dsh plugin --profile web add github:DIY-WASABI-LAB/dsh-session-hub",
+      "archived": false,
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/373421923?v=4"
     }
   ]
 }
