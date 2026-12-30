@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-30T06:58:34.351Z",
+  "generatedAt": "2026-12-30T13:12:46.124Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 43379,
-    "curated": 576,
+    "curated": 577,
     "automaticallyDiscovered": 43670,
-    "patchFilesConfirmed": 39977,
-    "published": 44246,
+    "patchFilesConfirmed": 39978,
+    "published": 44247,
     "manifestRejected": 4234,
     "pendingReview": 4234,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1472214,6 +1472214,38 @@
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/12806611?v=4"
+    },
+    {
+      "id": "zuoyunlai/dsh-attention-center",
+      "name": "dsh-attention-center",
+      "owner": "zuoyunlai",
+      "url": "https://github.com/zuoyunlai/dsh-attention-center",
+      "description": {
+        "zh": "注意力中心：把定时提醒、会话待办与未读会话聚合到一个入口。",
+        "en": "注意力中心：把定时提醒、会话待办与未读会话聚合到一个入口。"
+      },
+      "category": "session",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-12-30T12:44:17Z",
+      "addedAt": "2026-12-30",
+      "source": "curated",
+      "trustLevel": "curated",
+      "verification": {
+        "manifest": "shape_validated",
+        "patch": "exists",
+        "installation": "not_tested"
+      },
+      "install": "dsh plugin --profile web add github:zuoyunlai/dsh-attention-center",
+      "archived": false,
+      "topics": [
+        "attention",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/133208382?v=4"
     }
   ]
 }
