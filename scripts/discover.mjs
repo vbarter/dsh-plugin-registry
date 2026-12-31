@@ -9,6 +9,7 @@
  *   node scripts/discover.mjs --review-curated
  */
 import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { localizedDescription, looksGarbled, pluginDescription } from "./discovery-description.mjs";
 import { buildPluginsLite } from "./build-plugins-lite.mjs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -209,24 +210,6 @@ function orderPlugin(p) {
 }
 
 
-function looksGarbled(s) {
-  if (!s || typeof s !== "string") return false;
-  if (/[\uE000-\uF8FF]/.test(s)) return true;
-  const q = (s.match(/\?/g) || []).length;
-  const compact = s.replace(/\s/g, "");
-  if (q >= 6 && compact && q * 2 >= compact.length) return true;
-  if (/鎷栧|鏂囦欢|锛氳|鍏ユ|閫侊|顤傞|癁缁|銆侱/.test(s)) return true;
-  return false;
-}
-
-function pickDescription(pkgDesc, repoDesc) {
-  const a = String(pkgDesc || "").trim();
-  const b = String(repoDesc || "").trim();
-  if (a && !looksGarbled(a)) return a;
-  if (b && !looksGarbled(b)) return b;
-  return a || b;
-}
-
 function descTextOf(p) {
   const d = p && p.description;
   if (!d) return "";
@@ -384,14 +367,13 @@ async function classifyRepo(repoMeta, source) {
     }
   }
 
-  const descText = pickDescription(pkg && pkg.description, repoMeta.description);
   const src = source || "discovered";
   return {
     id: slugOf(owner, name),
     name: (pkg && pkg.name) || name,
     owner,
     url: repoMeta.html_url || "https://github.com/" + slugOf(owner, name),
-    description: { zh: descText, en: descText },
+    description: pluginDescription(pkg, repoMeta.description),
     category: guessCategory(repoMeta, pkg),
     stars: repoMeta.stargazers_count || 0,
     forks: repoMeta.forks_count || 0,
@@ -486,6 +468,8 @@ function mergeLive(existing, live, source) {
     const newDesc = descTextOf(live);
     if (newDesc && (!oldDesc || looksGarbled(oldDesc)) && !looksGarbled(newDesc)) {
       keep.description = live.description;
+    } else {
+      keep.description = localizedDescription(p, live);
     }
     if (live.topics && live.topics.length) keep.topics = live.topics;
     if (p.source === "discovered") {
@@ -589,6 +573,7 @@ async function fullScan() {
       const live = slugHits[0];
       kept.push({
         ...p,
+        description: localizedDescription(p, live),
         stars: live.stars,
         forks: live.forks,
         pushedAt: live.pushedAt,
