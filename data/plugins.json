@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T06:59:09.885Z",
+  "generatedAt": "2026-12-31T07:08:21.250Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,8 +53,8 @@
   },
   "stats": {
     "topicCandidates": 43636,
-    "curated": 576,
-    "automaticallyDiscovered": 43983,
+    "curated": 577,
+    "automaticallyDiscovered": 43982,
     "patchFilesConfirmed": 40274,
     "published": 44559,
     "manifestRejected": 4249,
@@ -110132,8 +110132,8 @@
       "owner": "ShawnRen57",
       "url": "https://github.com/ShawnRen57/dsh-whale-trail",
       "description": {
-        "zh": "Whale Trail · 鲸迹 — automatic local achievement badges for DeepSeek Harness",
-        "en": "Whale Trail · 鲸迹 — automatic local achievement badges for DeepSeek Harness"
+        "zh": "鲸迹 v5.0.0 的像素水族馆会随工作变化，跨天续聊长出珊瑚，多个子 Agent 协作引来鱼群，时间线记录六种海域变化。",
+        "en": "Whale Trail v5.0.0 grows coral when you resume chats across days. Subagent teams attract schools of fish."
       },
       "category": "theme",
       "stars": 4,
@@ -110141,14 +110141,14 @@
       "language": "TypeScript",
       "pushedAt": "2026-12-31T06:02:28Z",
       "addedAt": "2026-10-21",
-      "source": "discovered",
-      "trustLevel": "manifest_verified",
+      "source": "curated",
+      "trustLevel": "curated",
       "verification": {
         "manifest": "shape_validated",
         "patch": "exists",
         "installation": "not_tested"
       },
-      "install": "dsh plugin --profile web add github:ShawnRen57/dsh-whale-trail",
+      "install": "dsh plugin --profile web add github:ShawnRen57/dsh-whale-trail#9f8262ee1fd0066563374d7e92cfd40b829b7646 --ignore-scripts",
       "archived": false,
       "topics": [
         "achievements",
