@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T07:22:28.840Z",
+  "generatedAt": "2027-01-01T16:17:28.570Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 43859,
-    "curated": 576,
-    "automaticallyDiscovered": 44245,
+    "curated": 577,
+    "automaticallyDiscovered": 44244,
     "patchFilesConfirmed": 40523,
     "published": 44821,
     "manifestRejected": 4262,
     "pendingReview": 4262,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1073863,10 +1073863,10 @@
       "stars": 3,
       "forks": 0,
       "language": "TypeScript",
-      "pushedAt": "2026-10-17T03:43:35Z",
+      "pushedAt": "2027-01-01T16:12:13Z",
       "addedAt": "2026-10-04",
-      "source": "discovered",
-      "trustLevel": "manifest_verified",
+      "source": "curated",
+      "trustLevel": "curated",
       "verification": {
         "manifest": "shape_validated",
         "patch": "exists",
@@ -1073881,6 +1073881,7 @@
         "delivery-evidence",
         "developer-tools",
         "dsh",
+        "dsh-category-tool",
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/290615582?v=4"
