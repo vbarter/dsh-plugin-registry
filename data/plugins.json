@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T06:54:51.903Z",
+  "generatedAt": "2027-01-02T14:26:16.373Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 44094,
-    "curated": 576,
+    "curated": 577,
     "automaticallyDiscovered": 44503,
-    "patchFilesConfirmed": 40770,
-    "published": 45079,
+    "patchFilesConfirmed": 40771,
+    "published": 45080,
     "manifestRejected": 4273,
     "pendingReview": 4273,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1500414,6 +1500414,49 @@
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/12806611?v=4"
+    },
+    {
+      "id": "schvinkk/dsh-mediaforge",
+      "name": "@schvinkk/dsh-mediaforge",
+      "owner": "schvinkk",
+      "url": "https://github.com/schvinkk/dsh-mediaforge",
+      "description": {
+        "zh": "DSH MediaForge（小K自媒体工坊）DSH 组合包：内置快速创作、内容体检、发布检查清单与 7 平台适配工具，自动连接/启动本地 MediaForge 服务。",
+        "en": "DSH MediaForge（小K自媒体工坊）DSH 组合包：内置快速创作、内容体检、发布检查清单与 7 平台适配工具，自动连接/启动本地 MediaForge 服务。"
+      },
+      "category": "workflow",
+      "stars": 2,
+      "forks": 0,
+      "language": "Python",
+      "pushedAt": "2027-01-01T16:23:32Z",
+      "addedAt": "2027-01-02",
+      "source": "curated",
+      "trustLevel": "curated",
+      "verification": {
+        "manifest": "shape_validated",
+        "patch": "exists",
+        "installation": "not_tested"
+      },
+      "install": "dsh plugin --profile web add github:schvinkk/dsh-mediaforge",
+      "archived": false,
+      "topics": [
+        "ai",
+        "content-creation",
+        "creator-tools",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "mcp",
+        "media",
+        "mediaforge",
+        "multi-platform",
+        "plugin",
+        "rss",
+        "self-hosted",
+        "sqlite",
+        "workflow"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/297409223?v=4"
     }
   ]
 }
