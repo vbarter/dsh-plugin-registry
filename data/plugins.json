@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T06:54:51.903Z",
+  "generatedAt": "2027-01-02T14:20:27.156Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 44094,
-    "curated": 576,
-    "automaticallyDiscovered": 44503,
+    "curated": 577,
+    "automaticallyDiscovered": 44502,
     "patchFilesConfirmed": 40770,
     "published": 45079,
     "manifestRejected": 4273,
     "pendingReview": 4273,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -85808,8 +85808,8 @@
       "language": "JavaScript",
       "pushedAt": "2027-01-01T16:23:41Z",
       "addedAt": "2026-12-30",
-      "source": "discovered",
-      "trustLevel": "manifest_verified",
+      "source": "curated",
+      "trustLevel": "curated",
       "verification": {
         "manifest": "shape_validated",
         "patch": "exists",
