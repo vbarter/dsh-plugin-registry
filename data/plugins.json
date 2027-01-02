@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-02T06:54:51.903Z",
+  "generatedAt": "2027-01-02T14:20:21.526Z",
   "categories": {
     "ui": {
       "en": "UI Enhancements",
@@ -53,14 +53,14 @@
   },
   "stats": {
     "topicCandidates": 44094,
-    "curated": 576,
+    "curated": 577,
     "automaticallyDiscovered": 44503,
-    "patchFilesConfirmed": 40770,
-    "published": 45079,
+    "patchFilesConfirmed": 40771,
+    "published": 45080,
     "manifestRejected": 4273,
     "pendingReview": 4273,
     "quarantined": 1,
-    "discoveryMode": "partial"
+    "discoveryMode": "ingest"
   },
   "sources": {
     "curated": "https://awesome-dsh-plugin.com/plugins.json",
@@ -1500414,6 +1500414,43 @@
         "dsh-plugin"
       ],
       "icon": "https://avatars.githubusercontent.com/u/12806611?v=4"
+    },
+    {
+      "id": "schvinkk/kkgo-dsh-mobile-link",
+      "name": "kkgo-dsh-mobile-link",
+      "owner": "schvinkk",
+      "url": "https://github.com/schvinkk/kkgo-dsh-mobile-link",
+      "description": {
+        "zh": "KK Go Mobile Link — 在任意 DeepSeek Harness 内提供手机访问桥：无需安装 KK Go 桌面端，手机版即可通过局域网 / Tailscale 连接当前 DSH。",
+        "en": "KK Go Mobile Link — 在任意 DeepSeek Harness 内提供手机访问桥：无需安装 KK Go 桌面端，手机版即可通过局域网 / Tailscale 连接当前 DSH。"
+      },
+      "category": "tools",
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2027-01-02T14:18:52Z",
+      "addedAt": "2027-01-02",
+      "source": "curated",
+      "trustLevel": "curated",
+      "verification": {
+        "manifest": "shape_validated",
+        "patch": "exists",
+        "installation": "not_tested"
+      },
+      "install": "dsh plugin --profile web add github:schvinkk/kkgo-dsh-mobile-link",
+      "archived": false,
+      "topics": [
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "kkgo",
+        "kkgo-mobile-link",
+        "lan",
+        "mobile",
+        "qrcode",
+        "remote-access"
+      ],
+      "icon": "https://avatars.githubusercontent.com/u/297409223?v=4"
     }
   ]
 }
